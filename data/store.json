@@ -786,6 +786,13 @@
       "price_cents": 74999,
       "available": true,
       "target_cents": 65000
+    },
+    {
+      "id": 113,
+      "checked_at_utc": "2026-12-05T16:35:00+00:00",
+      "price_cents": 74999,
+      "available": true,
+      "target_cents": 65000
     }
   ],
   "outbox": [
